@@ -135,16 +135,10 @@ Encoding:
 
 ## 6) How to Run
 
-From the assignment folder:
+From the assignment folder, run scraper file:
 
 ```powershell
-cd C:\Users\singa\Downloads\data-sraping-assignment
-```
-
-Run scraper:
-
-```powershell
-& "C:\Users\singa\AppData\Local\Programs\Python\Launcher\py.exe" -3 scrape_ambitionbox.py
+py scrape_ambitionbox.py
 ```
 
 Expected console behavior:
